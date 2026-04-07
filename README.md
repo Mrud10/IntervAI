@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # RIPIS - Real-Time Interview Practice Intelligence System
 
 RIPIS is a professional interview preparation platform designed to help students and developers master key concepts in **DSA**, **Operating Systems**, and **DBMS** through structured reasoning, code examples, and an immersive, voice-assisted terminal experience.
